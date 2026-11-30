@@ -1,226 +1,50 @@
 {
     "stations": [
         {
-            "stationid": "1-GN9E-149",
-            "brandid": "GSD-206498",
-            "brand": "Reddy Express",
-            "code": 57,
-            "name": "Shell Reddy  Express Tocumwal",
-            "address": "Dean & Hill Streets, Tocumwal NSW 2714",
+            "stationid": "1-3DD2O0W",
+            "brandid": "1-257XHLW",
+            "brand": "Shell",
+            "code": 18079,
+            "name": "Buronga IGA Express",
+            "address": "141 Sturt Hwy, BURONGA NSW 2739",
             "location": {
-                "latitude": -35.808364,
-                "longitude": 145.559605,
-                "distance": 229.05
+                "latitude": -34.173813,
+                "longitude": 142.192966,
+                "distance": 2.58
             },
-            "isAdBlueAvailable": false
+            "isAdBlueAvailable": true
         },
         {
-            "stationid": "1-GPPT-192",
+            "stationid": "20639",
             "brandid": "1-3L9CXTK",
             "brand": "Ampol",
-            "code": 1078,
-            "name": "Ampol Tocumwal",
-            "address": "54 Deniliquin Road, Tocumwal NSW 2714",
+            "code": 20639,
+            "name": "TASCO Trentham Cliffs",
+            "address": "TRENTHAM CLIFFS CARAVAN PARK 6603 STURT HWY, TRENTHAM CLIFFS NSW 2738",
             "location": {
-                "latitude": -35.810776,
-                "longitude": 145.560793,
-                "distance": 228.81
+                "latitude": -34.224963,
+                "longitude": 142.247358,
+                "distance": 9.35
             },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-3LDMGH0",
-            "brandid": "1-3L9CXTK",
-            "brand": "Ampol",
-            "code": 18352,
-            "name": "Tasco Bunnaloo",
-            "address": "RMB 520, Bunnaloo NSW 2731",
-            "location": {
-                "latitude": -35.806156,
-                "longitude": 144.639746,
-                "distance": 225.01
-            },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-GN9E-721",
-            "brandid": "1-3U2AAFV",
-            "brand": "EG Ampol",
-            "code": 693,
-            "name": "EG Ampol Corowa",
-            "address": "Cnr Queen & Parliament Streets, Corowa NSW 2646",
-            "location": {
-                "latitude": -36.000344,
-                "longitude": 146.390444,
-                "distance": 238.15
-            },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-H5ID-1",
-            "brandid": "1-GFYV-0",
-            "brand": "BP",
-            "code": 2106,
-            "name": "BP Moama",
-            "address": "49/51 Meninya St, Moama NSW 2731",
-            "location": {
-                "latitude": -36.111205,
-                "longitude": 144.754666,
-                "distance": 190.2
-            },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-3G3N2TG",
-            "brandid": "1-GFYV-0",
-            "brand": "BP",
-            "code": 18148,
-            "name": "Barooga General Store",
-            "address": "37 Vermont Street, BAROOGA NSW 3644",
-            "location": {
-                "latitude": -35.912387,
-                "longitude": 145.69048,
-                "distance": 220.94
-            },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-GPPT-184",
-            "brandid": "1-3L9CXTK",
-            "brand": "Ampol",
-            "code": 1069,
-            "name": "Ampol Mathoura",
-            "address": "29 Moama Street, Mathoura NSW 2710",
-            "location": {
-                "latitude": -35.812882,
-                "longitude": 144.902353,
-                "distance": 222.44
-            },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-GUP0-32",
-            "brandid": "1-257XHLZ",
-            "brand": "Lowes",
-            "code": 1999,
-            "name": "Lowes Mulwala",
-            "address": "55-57 Melbourne Stre, Mulwala NSW 2647",
-            "location": {
-                "latitude": -35.986957,
-                "longitude": 146.007153,
-                "distance": 223.2
-            },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-34GYF8J",
-            "brandid": "27",
-            "brand": "Ampol Foodary",
-            "code": 17252,
-            "name": "Ampol Foodary Moama",
-            "address": "73 Meninya St, MOAMA NSW 2731",
-            "location": {
-                "latitude": -36.108156,
-                "longitude": 144.752866,
-                "distance": 190.56
-            },
-            "isAdBlueAvailable": false
-        },
-        {
-            "stationid": "1-GN9E-706",
-            "brandid": "1-3U2AAFV",
-            "brand": "EG Ampol",
-            "code": 676,
-            "name": "EG Ampol Moama",
-            "address": "2 Perricoota Rd, Moama NSW 2731",
-            "location": {
-                "latitude": -36.106522,
-                "longitude": 144.75068,
-                "distance": 190.76
-            },
-            "isAdBlueAvailable": false
+            "isAdBlueAvailable": true
         }
     ],
     "prices": [
         {
-            "stationcode": 57,
+            "stationcode": 18079,
             "fueltype": "U91",
-            "price": 219.8,
+            "price": 197.9,
             "priceunit": "litre",
             "description": null,
-            "lastupdated": "2026-11-16 21:05:38"
+            "lastupdated": "2026-11-30 04:51:28"
         },
         {
-            "stationcode": 676,
+            "stationcode": 20639,
             "fueltype": "U91",
-            "price": 249.9,
+            "price": 204.9,
             "priceunit": "litre",
             "description": null,
-            "lastupdated": "2026-11-13 05:42:24"
-        },
-        {
-            "stationcode": 693,
-            "fueltype": "U91",
-            "price": 235.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-15 22:12:25"
-        },
-        {
-            "stationcode": 1069,
-            "fueltype": "U91",
-            "price": 239.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-12 23:58:07"
-        },
-        {
-            "stationcode": 1078,
-            "fueltype": "U91",
-            "price": 224.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-17 05:56:14"
-        },
-        {
-            "stationcode": 1999,
-            "fueltype": "U91",
-            "price": 239.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-16 08:30:24"
-        },
-        {
-            "stationcode": 2106,
-            "fueltype": "U91",
-            "price": 239.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-18 02:15:06"
-        },
-        {
-            "stationcode": 17252,
-            "fueltype": "U91",
-            "price": 249.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-10 01:07:26"
-        },
-        {
-            "stationcode": 18148,
-            "fueltype": "U91",
-            "price": 239.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-09 21:36:03"
-        },
-        {
-            "stationcode": 18352,
-            "fueltype": "U91",
-            "price": 232.9,
-            "priceunit": "litre",
-            "description": null,
-            "lastupdated": "2026-11-17 20:32:25"
+            "lastupdated": "2026-11-29 20:52:40"
         }
     ]
 }
