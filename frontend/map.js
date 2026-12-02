@@ -7,7 +7,7 @@ const myForm = document.getElementById('location-form');
 // Intial map API setup
 const melbourneCoordinates = [-37.8136, 144.9631]
 const key = 'my_map_key';
-const map = L.map('myMap').setView(melbourneCoordinates, 14); //starting position
+const map = L.map('myMap').setView(melbourneCoordinates, 11); //starting position
 
 
 L.tileLayer(`https://api.maptiler.com/maps/streets-v4/{z}/{x}/{y}.png?key=${key}`,{ //style URL
@@ -56,7 +56,7 @@ async function displayStations(event) {
         if (location_result["state"] === 'Victoria') {
             console.log('Location in Victoria');
             apiUrl = vicApiUrl;
-        } else if (location_result["state"] === 'New South Wales') {
+        } else if (location_result["state"] === 'New South Wales' || location_result["state"] === 'Tasmania') {
             console.log('Location in NSW');
             apiUrl = nswApiUrl;
         } else {
@@ -68,7 +68,8 @@ async function displayStations(event) {
     }
     console.log(location_result);
 
-    L.marker([location_result["latitude"], location_result["longitude"]], {icon: centreIcon})
+    centreCoordinates = [location_result["latitude"], location_result["longitude"]]
+    L.marker(centreCoordinates, {icon: centreIcon})
     .addTo(markerGroup)
     .bindPopup(params.get('location'));
 
@@ -87,6 +88,7 @@ async function displayStations(event) {
         .addTo(markerGroup)
         .bindPopup(`${result[step]["fuel_type"]} ${result[step]["name"]}: ${result[step]["price"]}c/L, ${result[step]["distance"]}km`);
     }
+    map.setView([location_result["latitude"], location_result["longitude"]], 13)
     } catch (error) {
         console.error('Error:', error);
     }
