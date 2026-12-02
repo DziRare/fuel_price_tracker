@@ -6,7 +6,7 @@ const myForm = document.getElementById('location-form');
 
 // Intial map API setup
 const melbourneCoordinates = [-37.8136, 144.9631]
-const key = 'my_map_key';
+const key = 'gIWAca93hZdDMgKZiw8U';
 const map = L.map('myMap').setView(melbourneCoordinates, 11); //starting position
 
 
