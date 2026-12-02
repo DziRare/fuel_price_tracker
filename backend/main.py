@@ -11,26 +11,24 @@ from fuel_api_nsw import retrieve_nearby_fuel_prices
 agent = Nominatim(user_agent="Geopy Library")
 
 #Displaying information to the user
-def display_info(fuel_type, distance):
-    with open("nearby_prices.json") as file:
-        data = json.load(file)
-        fuel_stations = data['stations']
-        fuel_prices = data['prices']
+def display_info(data, fuel_type, distance):
+    fuel_stations = data['stations']
+    fuel_prices = data['prices']
 
-        for station in fuel_stations:
-            for fuel in fuel_prices:
-                if station['code'] == fuel['stationcode']:
-                    station.update(fuel)
-        print("\n--------------------------------------------------------------\n")
-        print(f"Here are the nearest petrol stations that serve {fuel_type} fuel within a {distance}km radius:\n")
-        for station in fuel_stations:
-            print(f"Price: {station['price']}")
-            print(f"Name: {station['name']}")
-            print(f"Address: {station['address']}")
-            print(f"Fuel: {station['fueltype']}")
-            print(f"Distance from location: {station['location']['distance']}km \n")
+    for station in fuel_stations:
+        for fuel in fuel_prices:
+            if station['code'] == fuel['stationcode']:
+                station.update(fuel)
+    print("\n--------------------------------------------------------------\n")
+    print(f"Here are the nearest petrol stations that serve {fuel_type} fuel within a {distance}km radius:\n")
+    for station in fuel_stations:
+        print(f"Price: {station['price']}")
+        print(f"Name: {station['name']}")
+        print(f"Address: {station['address']}")
+        print(f"Fuel: {station['fueltype']}")
+        print(f"Distance from location: {station['location']['distance']}km \n")
 
-        return fuel_stations
+    return fuel_stations
 
 
 if __name__ == "__main__":

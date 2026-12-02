@@ -5,8 +5,9 @@ const location_api_url = 'http://127.0.0.1:8000/location';
 const myForm = document.getElementById('location-form');
 
 // Intial map API setup
-const key = 'my_api_key';
-const map = L.map('myMap').setView([-33.865143, 151.209900], 14); //starting position
+const melbourneCoordinates = [-37.8136, 144.9631]
+const key = 'my_map_key';
+const map = L.map('myMap').setView(melbourneCoordinates, 14); //starting position
 
 
 L.tileLayer(`https://api.maptiler.com/maps/streets-v4/{z}/{x}/{y}.png?key=${key}`,{ //style URL

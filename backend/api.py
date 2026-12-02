@@ -40,8 +40,8 @@ def get_stations(location: str, fuel_type: str, distance: int):
 
     print(f"\n\nLOCATION IS IN: {state}\n\n")
 
-    retrieve_nearby_fuel_prices(coordinates.latitude, coordinates.longitude, fuel_type, distance)
-    display = display_info(fuel_type, distance)
+    nearby_stations = retrieve_nearby_fuel_prices(coordinates.latitude, coordinates.longitude, fuel_type, distance)
+    display = display_info(nearby_stations, fuel_type, distance)
     
     details = []
     for station in display:
