@@ -1,7 +1,7 @@
 // Use the local backend while developing, the deployed one otherwise.
 // Replace the URL below with your backend's Vercel URL.
 const isLocal = ['localhost', '127.0.0.1', ''].includes(window.location.hostname);
-const API_BASE = isLocal ? 'http://127.0.0.1:8000' : 'https://fuel-price-tracker-api.vercel.app/';
+const API_BASE = isLocal ? 'http://127.0.0.1:8000' : 'https://fuel-price-tracker-api.vercel.app';
 
 // Specify the API endpoint for user data
 const vicApiUrl = `${API_BASE}/stations_victoria`;
