@@ -9,10 +9,10 @@ from geopy.geocoders import Nominatim
 
 load_dotenv()
 
-api_key = os.getenv("API_KEY")
-api_secret = os.getenv('API_SECRET')
+api_key_nsw = os.getenv("API_KEY_NSW")
+api_secret_nsw = os.getenv('API_SECRET_NSW')
 
-credentials = f"{api_key}:{api_secret}"
+credentials = f"{api_key_nsw}:{api_secret_nsw}"
 encoded_credentials = base64.b64encode(credentials.encode()).decode()
 
 #Retriving access token to access NSW Fuel APIs
@@ -49,7 +49,7 @@ def retrieve_nearby_fuel_prices(latitude, longitude, fueltype="U91", radius=5):
 
     headers = {
         'authorization': f"Bearer {access_token}",
-        'apikey': api_key,
+        'apikey': api_key_nsw,
         'content-type': "application/json",
         'transactionid': f"{uuid.uuid4()}",
         'requesttimestamp': f"{datetime.datetime.now()}"
