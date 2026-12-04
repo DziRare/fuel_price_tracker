@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 720" width="330" height="360">
+  <!-- Pump body -->
+  <rect x="15" y="15" width="475" height="685" rx="72" fill="#FF3133"/>
+  <!-- Display window -->
+  <rect x="82" y="90" width="343" height="323" rx="72" fill="#FFF5FC"/>
+  <!-- Hose -->
+  <path d="M482 445 C515 465 518 540 520 605 C522 655 548 650 578 600 C618 490 610 340 580 215"
+        fill="none" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+  <!-- Nozzle -->
+  <g fill="#000" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="550" y="120" width="60" height="105" rx="16" transform="rotate(-10 580 172)"/>
+    <path d="M566 125 L556 82 Q550 58 522 58" fill="none" stroke-width="22"/>
+  </g>
+</svg>

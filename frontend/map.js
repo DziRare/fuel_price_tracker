@@ -10,9 +10,9 @@ const location_api_url = `${API_BASE}/location`;
 const myForm = document.getElementById('location-form');
 
 // Intial map API setup
-const melbourneCoordinates = [-37.8136, 144.9631]
+const melbourneCoordinates = [-35.2820, 149.1290]
 const key = 'gIWAca93hZdDMgKZiw8U';
-const map = L.map('myMap').setView(melbourneCoordinates, 11); //starting position
+const map = L.map('myMap').setView(melbourneCoordinates, 6); //starting position
 
 
 L.tileLayer(`https://api.maptiler.com/maps/streets-v4/{z}/{x}/{y}.png?key=${key}`,{ //style URL
@@ -35,6 +35,18 @@ const centreIcon = L.divIcon({
     className: 'search-centre',
     iconSize: [30, 30],
     iconAnchor: [12, 10]
+})
+
+const pinIcon = L.icon({
+    iconUrl: 'assets/map_pin_star.svg',
+    iconSize: [50, 50],
+	iconAnchor: [23, 50]
+})
+
+const stationIcon = L.icon({
+    iconUrl: 'assets/fuel_pump.svg',
+    iconSize: [30, 30],
+	iconAnchor: [0, 0]
 })
 
 const markerGroup = L.layerGroup().addTo(map);
@@ -74,13 +86,17 @@ async function displayStations(event) {
     console.log(location_result);
 
     centreCoordinates = [location_result["latitude"], location_result["longitude"]]
-    L.marker(centreCoordinates, {icon: centreIcon})
+    L.marker(centreCoordinates, {icon: pinIcon})
     .addTo(markerGroup)
-    .bindPopup(params.get('location'));
+    // .bindPopup(params.get('location'));
 
     const response = await fetch(`${apiUrl}?${params}`);
     const result = await response.json();
     console.log('Success:', result);
+
+    if (result.length === 0) {
+        alert("No fuel stations within specified distance");
+    }
 
     for (let step = 0; step < result.length; step++) {
         console.log(`Name: ${result[step]["name"]}`);
@@ -89,11 +105,11 @@ async function displayStations(event) {
         console.log(`Fuel: ${result[step]["fuel_type"]}`);
         console.log(`Distance: ${result[step]["distance"]}km`);
         
-        L.marker([result[step]["latitude"], result[step]["longitude"]], {icon: fuelIcon})
+        L.marker([result[step]["latitude"], result[step]["longitude"]], {icon: stationIcon})
         .addTo(markerGroup)
         .bindPopup(`${result[step]["fuel_type"]} ${result[step]["name"]}: ${result[step]["price"]}c/L, ${result[step]["distance"]}km`);
     }
-    map.setView([location_result["latitude"], location_result["longitude"]], 13)
+    map.setView([location_result["latitude"], location_result["longitude"]], 15)
     } catch (error) {
         console.error('Error:', error);
     }
