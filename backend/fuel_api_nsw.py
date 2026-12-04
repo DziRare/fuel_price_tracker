@@ -58,7 +58,7 @@ def retrieve_nearby_fuel_prices(latitude, longitude, fueltype="U91", radius=5):
     response = requests.request("POST", url, json=payload, headers=headers)
     data = response.json()
 
-    with open("nearby_prices_nsw.json", "w") as file:
-        file.write(json.dumps(data, indent=4))
+    # with open("nearby_prices_nsw.json", "w") as file:
+    #     file.write(json.dumps(data, indent=4))
 
     return data
